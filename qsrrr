@@ -1,0 +1,94 @@
+--// QSrrr Da Hood Silent Aim + Aim Assist + Triggerbot + More (2025)
+--// Made for latest Da Hood netcode / prediction
+
+local script_key = 'nYohLEDEusavGqzEfdNLqbCwryZRyyPN'
+shared.qsrrr = {
+    ['General'] = {
+        ['Key'] = 'DontEditThisAtAll',
+        ['Binds'] = {
+            ['Aim Bot Target'] = 'C',
+            ['Trigger Bot'] = 'C',
+            ['Trigger Bot Target'] = 'C',
+            ['Silent Aim Target'] = 'C',
+            ['Inventory Sorter'] = 'B',
+            ['Walk Speed'] = 'V',
+        },
+        ['Multi Thread'] = true,
+        ['Target Mode'] = 'Target',
+    },
+    ['Aim Assist'] = {
+        ['Enabled'] = true,
+        ['Distance'] = 750,
+        ['Smoothness'] = 08651,
+        ['Easing Style'] = 'Circular',
+        ['Easing Direction'] = 'InOut',
+        ['Hit Part'] = 'HumanoidRootPart',
+        ['Closest Point'] = { ['Mode'] = 'Scaled', ['Scale'] = 100000000000 },
+        ['Prediction'] = { ['X'] = 0.126221, ['Y'] = 0.129221, ['Z'] = 0.101221,
+            ['Clamp Y Axis'] = { ['Enabled'] = true, ['Dynamic'] = true, ['Clamp'] = 30 }
+        },
+    },
+    ['Silent Aim'] = {
+        ['Enabled'] = true,
+        ['Distance'] = 750,
+        ['Client Mode'] = false,
+        ['Target Line'] = { ['Enabled'] = true, ['Regular'] = Color3.fromRGB(255,255,255), ['In FOV'] = Color3.fromRGB(216,103,103) },
+        ['Hit Part'] = 'Closest Point',
+        ['Closest Point'] = { ['Mode'] = 'Scaled', ['Scale'] = 10000000 },
+        ['Prediction'] = { ['X'] = 0.12174, ['Y'] = 0.12174, ['Z'] = 0.12174,
+            ['Clamp Y Axis'] = { ['Enabled'] = true, ['Dynamic'] = false, ['Clamp'] = 15 }
+        },
+        ['FOV'] = {
+            ['Enabled'] = true, ['Visible'] = false, ['Scan'] = math.huge, ['Mode'] = '2D',
+            ['2D'] = { ['X'] = 140000, ['Y'] = 140000 },
+            ['3D'] = { ['Prediction'] = false, ['X'] = 140000, ['Y'] = 140000, ['Z'] = 140000 }
+        },
+    },
+    ['Trigger Bot'] = {
+        ['Enabled'] = true,
+        ['Distance'] = 750,
+        ['Cooldown'] = 0,
+        ['Prediction'] = { ['X'] = 0.119695, ['Y'] = 0.119695, ['Z'] = 0.119695 },
+        ['Activation'] = { ['Mode'] = 'Keybind', ['Type'] = 'Toggle' },
+        ['FOV'] = { ['Enabled'] = true, ['Visible'] = false, ['Scan'] = math.huge,
+            ['2D'] = { ['Prediction'] = false, ['X'] = 30, ['Y'] = 30 }
+        },
+    },
+    ['Player Modifications'] = {
+        ['Anti Fall'] = true,
+        ['Speed'] = {
+            ['Enabled'] = true,
+            ['Low Health'] = { ['Value'] = 8.7 },
+            ['Reloading'] = { ['Value'] = 8.7 },
+            ['Default'] = { ['Value'] = 12 },
+        },
+    },
+    ['Weapon Modifications'] = {
+        ['Spread Changer'] = {
+            ['Enabled'] = true,
+            ['[Double-Barrel SG]'] = { ['Value'] = 0 },
+            ['[TacticalShotgun]'] = { ['Value'] = 0 },
+            ['[Shotgun]'] = { ['Value'] = 0 },
+        },
+        ['Double Tap'] = {
+            ['Enabled'] = true,
+            ['[Revolver]'] = { ['Value'] = true },
+            ['[Silencer]'] = { ['Value'] = true },
+            ['[Glock]'] = { ['Value'] = true },
+        },
+        ['Delay Changer'] = {
+            ['Enabled'] = false,
+            ['[Double-Barrel SG]'] = { ['Value'] = 0.0595 },
+            ['[TacticalShotgun]'] = { ['Value'] = 0.0095 },
+            ['[Revolver]'] = { ['Value'] = 0.0095 },
+        },
+    },
+    ['Game Utilities'] = {
+        ['Inventory Sorter'] = {
+            ['Enabled'] = true,
+            ['Order'] = { '[Revolver]', '[TacticalShotgun]', '[Double-Barrel SG]', '[Knife]' },
+        },
+    },
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/loganbrookoverlogan-max/tgh/refs/heads/main/sdf?token=GHSAT0AAAAAADQY7YFK7TFTUFSUJ2FXTB2U2JVD6AQ"))()
